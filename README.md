@@ -9,8 +9,6 @@ AWARE ist ein Open-Source Smart Home Sensor, der wichtige Ereignisse in deinem A
 
 Inspiriert von [Google Little Signals](https://littlesignals.withgoogle.com) – einem Designexperiment das untersucht wie Technologie im Hintergrund bleiben kann und nur dann in den Vordergrund tritt wenn es wirklich nötig ist – nutzt AWARE die sanfte Bewegung eines Servomotors um auf Ereignisse aufmerksam zu machen. Ein kleiner Stift fährt aus einem kompakten 3D-gedruckten Gehäuse heraus und signalisiert damit: etwas hat sich verändert. Kein Lärm. Keine grellen Signale. Nur eine dezente, physische Geste.
 
----
-
 ## Anwendungsbeispiele
 
 AWARE lässt sich in Kombination mit nahezu jedem Smart Home Sensor, Gerät oder Automation einsetzen:
@@ -23,8 +21,6 @@ AWARE lässt sich in Kombination mit nahezu jedem Smart Home Sensor, Gerät oder
 - **Jemand ist zuhause** – Präsenzerkennung steuert AWARE als Begrüßungsgeste
 
 Die Möglichkeiten sind unbegrenzt – AWARE reagiert auf jeden Zustand oder jedes Ereignis das dein Smart Home erkennen kann.
-
----
 
 ## Features
 
@@ -39,8 +35,6 @@ Die Möglichkeiten sind unbegrenzt – AWARE reagiert auf jeden Zustand oder jed
 **OTA-Updates** – Firmware-Updates werden drahtlos eingespielt.
 
 **Vollständig Open Source** – Code, 3D-Druckdateien und Dokumentation frei verfügbar.
-
----
 
 ## Benötigte Hardware
 
@@ -63,17 +57,8 @@ Außerdem: USB-C Kabel (Datenkabel), USB-Netzteil 5V/1A, 3 Jumper-Kabel
 | Braun (GND) | GND |
 | Orange/Gelb (Signal) | GPIO4 |
 
----
 
-## 3D-Druck
 
-Das Gehäuse ist auf einem Standard-FDM-Drucker druckbar.
-
-- Material: PLA oder PETG
-- Kein Support nötig
-- 2 Perimeter, 15% Infill
-
----
 
 ## Software & Firmware
 
@@ -82,7 +67,6 @@ AWARE verwendet **ESPHome** als Firmware-Basis mit dem **HAP-ESPHome** Component
 > [!IMPORTANT]
 > Bei sehr schnellen, aufeinanderfolgenden Schaltungen kann der Servo auf dem ESP32-S3 kurz pausieren. Für den typischen AWARE-Einsatz (gelegentliche Benachrichtigungen) ist das nicht relevant. Im Repository liegt zusätzlich ein Arduino-Sketch der dieses Problem vollständig umgeht.
 
----
 
 ## Lizenz
 
