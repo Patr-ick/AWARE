@@ -46,11 +46,11 @@ Die Möglichkeiten sind unbegrenzt – AWARE reagiert auf jeden Zustand oder jed
 
 **Microcontroller:**
 Waveshare ESP32-S3-Zero mit vorgelöteten Stiftleisten
-[AMAZON LINK]
+https://amzn.eu/d/01d0tAqe
 
 **Servo:**
 MG90S Servo mit Metallgetriebe
-[AMAZON LINK]
+https://amzn.eu/d/06pK5EWt
 
 
 Außerdem: USB-C Kabel (Datenkabel), USB-Netzteil 5V/1A, 3 Jumper-Kabel
