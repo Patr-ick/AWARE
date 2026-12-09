@@ -2,7 +2,8 @@
 
 **Ein subtiler, unaufdringlicher Benachrichtigungssensor für dein Smart Home**
 
-<img width="1448" height="1086" alt="Aware-sensor" src="https://github.com/user-attachments/assets/9e8c4720-7b46-41a3-9f40-61b8a5224d1c" />
+<img width="1448" height="1086" alt="aware-title-image" src="https://github.com/user-attachments/assets/e1a28f01-5c8b-4afc-abc3-c2e6785b1275" />
+
 
 > This image was created by using AI
 
