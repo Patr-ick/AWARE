@@ -72,6 +72,10 @@ AWARE verwendet **ESPHome** als Firmware-Basis mit dem **HAP-ESPHome** Component
 > [!IMPORTANT]
 > Bei sehr schnellen, aufeinanderfolgenden Schaltungen kann der Servo auf dem ESP32-S3 kurz pausieren. Für den typischen AWARE-Einsatz (gelegentliche Benachrichtigungen) ist das nicht relevant. Im Repository liegt zusätzlich ein Arduino-Sketch der dieses Problem vollständig umgeht.
 
+## 3D Settings
+
+Drucke das Gehäuse auf dem Kopf und aktiviere Stützstrukturen (tree) für das Schraubenloch.
+Alle anderen Teile benötigen keine Stützen.
 
 ## Lizenz
 
