@@ -14,7 +14,7 @@ substitutions:
   device_name:       "aware-sensor"
   friendly_name:     "Aware Sensor"
 
-  hotspot_ssid:      "Aware Setup"          # ⚙️  Hotspot-Name den Käufer sieht
+  hotspot_ssid:      "Aware Setup"          # ⚙️  Hotspot-Name
   ota_password:      "BITTE_AENDERN"        # ⚙️  Vor Flash setzen!
   homekit_code:      "461-53-287"           # ⚙️  Format XXX-XX-XXX
   api_key:           "BITTE_BASE64_KEY_EINTRAGEN" # ⚙️  Base64, 32 Bytes
