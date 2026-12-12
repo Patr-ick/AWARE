@@ -14,7 +14,7 @@ substitutions:
   device_name:       "aware-sensor"
   friendly_name:     "Aware Sensor"
 
-  hotspot_ssid:      "Aware Setup"          # ⚙️  Hotspot-Name
+  hotspot_ssid:      "Aware Setup"          # ⚙️  Hotspot-Name den Käufer sieht
   ota_password:      "BITTE_AENDERN"        # ⚙️  Vor Flash setzen!
   homekit_code:      "461-53-287"           # ⚙️  Format XXX-XX-XXX
   api_key:           "BITTE_BASE64_KEY_EINTRAGEN" # ⚙️  Base64, 32 Bytes
@@ -74,6 +74,11 @@ api:
 ota:
   - platform: esphome
     password: ${ota_password}
+
+# ── Weboberfläche (ESPHome Standard-UI) ────────────────────────────────
+web_server:
+  port: 80
+  ota: false    
 
 # ── HomeKit ────────────────────────────────────────────────────────────
 homekit_base:
