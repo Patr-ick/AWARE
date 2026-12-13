@@ -59,8 +59,12 @@ Der ESP32-S3-Zero muss beim ersten Flash manuell in den Bootloader-Modus:
 
 1. ESPHome Dashboard öffnen: `http://localhost:6052`
 2. Klicke auf **+ New Device**
-3. Wähle **Continue** → gib `aware` als Namen ein
-4. Wähle als Board: **ESP32-S3**
+3. Wähle **Continue** → gib z.B. `aware-sensor` als Namen ein
+<img width="512" height="495" alt="Bildschirmfoto 2026-12-11 um 15 21 49" src="https://github.com/user-attachments/assets/54680e64-7d2f-4af1-bd29-3d22444f226d" />
+
+4. Wähle als Board: **ESP32-S3** und klicke "Select"
+<img width="738" height="436" alt="Bildschirmfoto 2026-12-11 um 15 21 32" src="https://github.com/user-attachments/assets/e3f35cc5-1459-462f-8795-d29a4a0ff65b" />
+
 5. Klicke auf **Skip** (wir nutzen unsere eigene YAML)
 6. Klicke auf das neue Gerät → **Edit** → lösche den gesamten Inhalt
 7. Füge den Inhalt deiner angepassten `servo-s3-zero.yaml` ein
