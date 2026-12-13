@@ -52,7 +52,7 @@ MG90S Servo mit Metallgetriebe
 https://amzn.eu/d/06pK5EWt
 
 
-Außerdem: USB-C Kabel (Datenkabel), USB-Netzteil 5V/1A, 3 Jumper-Kabel
+Außerdem: M3 Gewindehülse zum einlöten, M3 Gewindeschraube, USB-C Kabel (Datenkabel), USB-Netzteil 5V/1A, 3 Jumper-Kabel
 
 **Verdrahtung:**
 
